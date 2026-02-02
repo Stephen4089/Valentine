@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>For Pradhyuthi 💖</title>
+
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(to bottom right, #ffb3c6, #ff758f);
+            min-height: 100vh;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #5a0f2e;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 35px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+            max-width: 450px;
+            animation: fadeIn 1.2s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h1,
+        h2 {
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+        }
+
+        img {
+            width: 100%;
+            border-radius: 15px;
+            margin-bottom: 20px;
+        }
+
+        button {
+            font-size: 1.2rem;
+            padding: 10px 25px;
+            margin: 10px;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+        }
+
+        #yes {
+            background-color: #ff4d6d;
+            color: white;
+        }
+
+        #no {
+            background-color: #ced4da;
+            position: absolute;
+        }
+
+        .music a {
+            color: #1db954;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .todo {
+            text-align: left;
+            margin-top: 20px;
+            background: #fff0f3;
+            padding: 20px;
+            border-radius: 15px;
+        }
+
+        .todo label {
+            display: block;
+            margin: 10px 0;
+            font-size: 1.05rem;
+            cursor: pointer;
+        }
+
+        .todo input {
+            margin-right: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="main" class="card">
+        <h1>Pradhyuthi 💕</h1>
+
+        <img src="us.jpg" alt="Us 💖">
+
+        <p>Will you be my Valentine?</p>
+
+        <button id="yes">Yes 💖</button>
+        <button id="no">No 💔</button>
+
+        <div class="music">
+            🎶 Press play before answering<br><br>
+            <a href="https://open.spotify.com/track/1cKHdTo9u0ZymJdPGSh6nq" target="_blank">
+                ▶ Shameless – The Weeknd
+            </a>
+        </div>
+    </div>
+
+    <script>
+        const noBtn = document.getElementById("no");
+        const yesBtn = document.getElementById("yes");
+        const main = document.getElementById("main");
+
+        noBtn.addEventListener("mouseover", () => {
+            const x = Math.random() * (window.innerWidth - 100);
+            const y = Math.random() * (window.innerHeight - 50);
+            noBtn.style.left = x + "px";
+            noBtn.style.top = y + "px";
+        });
+
+        yesBtn.addEventListener("click", () => {
+            main.innerHTML = `
+      <h1>Okay you’re officially my Valentine 💍</h1>
+      <p>You are mine. Forever. ❤️</p>
+
+      <h2>Our To-Do List 💕</h2>
+
+      <div class="todo">
+        <label><input type="checkbox"> Go on more late-night drives 🌙</label>
+        <label><input type="checkbox"> Plan a date just for us 🍽️</label>
+        <label><input type="checkbox"> Travel somewhere new together ✈️</label>
+        <label><input type="checkbox"> Watch movies cuddled up 🎬</label>
+        <label><input type="checkbox"> Support each other on bad days 🤍</label>
+        <label><input type="checkbox"> Celebrate every little win 🥂</label>
+        <label><input type="checkbox"> Never stop choosing each other 💍</label>
+        <label><input type="checkbox"> And Get our 🇨🇦 Passport together </label>
+      </div>
+
+      <p style="margin-top:20px;">
+        We don’t have to rush anything.<br>
+        Just you and me one checkbox at a time ❤️
+      </p>
+    `;
+        });
+    </script>
+
+</body>
+
+</html>
